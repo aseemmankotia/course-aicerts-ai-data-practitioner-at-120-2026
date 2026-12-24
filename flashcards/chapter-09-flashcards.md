@@ -1,0 +1,16 @@
+## Chapter 9: Advanced Machine Learning Techniques — Flashcards
+
+| # | Front (Question) | Back (Answer) |
+|---|-----------------|---------------|
+| 1 | Typical k value used for k-fold cross-validation? | k=5 or k=10 is standard. Lower k → more bias in the performance estimate (less training data per fold); higher k (toward n) → more variance across fold estimates and higher compute cost. Exam tip: default 'robust CV' answer is k=10. |
+| 2 | What is LOOCV and when is k = n? | Leave-One-Out Cross-Validation sets k equal to the number of samples (one sample validated per fold). Low bias, but high variance and computationally expensive — rarely the exam's preferred answer for large datasets. |
+| 3 | Bagging vs Boosting — training order and goal? | Bagging = parallel, independent models trained on bootstrap samples (e.g., Random Forest) → reduces variance. Boosting = sequential, each model corrects prior errors (e.g., AdaBoost, Gradient Boosting, XGBoost) → reduces bias. |
+| 4 | L1 (Lasso) vs L2 (Ridge) — key effect on coefficients? | L1 penalizes \|coefficients\|, can shrink weak coefficients to exactly zero → built-in feature selection. L2 penalizes coefficients², shrinks toward zero but rarely to exactly zero → better for handling multicollinearity. |
+| 5 | Grid Search vs Random Search — efficiency in high-dimensional hyperparameter spaces? | Random Search samples a fixed number of random combinations and is more efficient under limited compute budget in high dimensions (Bergstra & Bengio, 2012). Grid Search is exhaustive — trial count grows exponentially with parameter count. |
+| 6 | Random Forest = Bagging + what extra source of randomness? | Random feature subset selection at each split (default: √n_features for classification). This decorrelates the trees further, reducing variance beyond plain bagging. |
+| 7 | Standard neural network layer structure? | Input layer → one or more Hidden layers → Output layer. Exam tip: number and width of hidden layers controls model capacity, directly affecting the bias-variance tradeoff. |
+| 8 | Correct activation function for a binary classification output layer? | Sigmoid — squashes output to (0,1), interpreted as a probability. Softmax is reserved for multi-class (>2 nodes) output layers, not a single binary output node. |
+| 9 | Most common activation function for hidden layers in deep networks? | ReLU: f(x) = max(0, x). Avoids the vanishing gradient problem common with Sigmoid/Tanh in deep architectures, and is computationally cheap. |
+| 10 | Bias-variance tradeoff — effect of increasing model complexity? | Bias decreases, variance increases. Exam tip: underfitting = high bias (model too simple); overfitting = high variance (model too sensitive to training data). |
+| 11 | scikit-learn classes for hyperparameter tuning? | GridSearchCV = exhaustive search over a defined grid. RandomizedSearchCV = random sampling of combinations, with n_iter controlling the number of trials (i.e., the compute budget). |
+| 12 | Heavily-tested boosting algorithm examples? | AdaBoost (reweights misclassified samples each round) and Gradient Boosting/XGBoost (fits new models to residual errors via gradient descent). Both reduce bias through sequential correction. |

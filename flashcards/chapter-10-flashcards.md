@@ -1,0 +1,16 @@
+## Chapter 10: Turning Analysis into Decisions — Flashcards
+
+| # | Front (Question) | Back (Answer) |
+|---|-----------------|---------------|
+| 1 | Standard significance threshold (alpha) used in business A/B testing? | 0.05 (5%). Exam tip: p < 0.05 means the result is statistically significant at 95% confidence — it does NOT mean a 95% probability the hypothesis is true. |
+| 2 | What does a 95% confidence interval actually mean? | If the experiment were repeated many times, 95% of the resulting intervals would contain the true population value. Exam tip: it does NOT mean a 95% chance the true value lies in this one specific interval. |
+| 3 | Relationship between margin of error and sample size? | Margin of error shrinks as sample size grows, proportional to 1/sqrt(n). Exam tip: quadrupling sample size only halves the margin of error. |
+| 4 | p-value definition? | Probability of observing data this extreme (or more) assuming the null hypothesis is true. Exam tip: it is NOT the probability that the null hypothesis itself is true — a frequently tested misconception. |
+| 5 | Type I error vs Type II error? | Type I (false positive): rejecting a true null hypothesis. Type II (false negative): failing to reject a false null hypothesis. Exam tip: lowering alpha reduces Type I errors but raises Type II error risk. |
+| 6 | Chi-square test vs t-test — when to use each? | Chi-square/proportion test: compares categorical outcomes like conversion rate. T-test: compares means of continuous data like average order value. Exam tip: A/B test on conversion rate requires a proportion test, not a t-test. |
+| 7 | Leading KPI vs lagging KPI? | Leading KPI predicts future outcomes (e.g., trial signups). Lagging KPI measures past results (e.g., quarterly revenue). Exam tip: choose leading KPIs when the decision requires early course-correction. |
+| 8 | Vanity metric vs actionable metric? | Vanity metric (e.g., total page views) looks impressive but doesn't guide decisions. Actionable metric (e.g., conversion rate by channel) directly informs a decision. Exam tip: scenario questions test picking the actionable metric over the flashy one. |
+| 9 | Confirmation bias vs survivorship bias? | Confirmation bias: favoring data that supports existing beliefs. Survivorship bias: analyzing only successful/surviving cases while ignoring failures. Exam tip: a scenario analyzing only 'successful customers' signals survivorship bias. |
+| 10 | Core requirement for a valid A/B test design? | Random assignment of users to control vs treatment, run concurrently over a full business cycle. Exam tip: running control one month and treatment the next introduces a time-based confound — a classic exam trap. |
+| 11 | Purpose of a control group in an experiment? | Baseline group that does NOT receive the change, used to isolate the treatment's true effect. Exam tip: without a control group, you cannot attribute observed change to the intervention versus external factors. |
+| 12 | How to communicate statistical uncertainty to non-technical stakeholders? | Translate stats into plain-language ranges and business risk (e.g., 'expect a 3–7% lift, most likely 5%' instead of 'p=0.03, CI [3,7]'). Exam tip: exam rewards answers that frame uncertainty in terms of business impact, not raw statistics. |
